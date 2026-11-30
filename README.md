@@ -434,6 +434,27 @@ The query returns customers who made at least five completed transactions within
 Business interpretation -
 This analysis helps identify periods of unusually high customer activity. Frequent transactions within a short period may indicate unusual behaviour and can be selected for further investigation.
 
+* Unusual Activity
+
+Business question -
+Which customers show a significant increase in monthly transaction frequency compared to their historical activity?
+
+SQL techniques -
+•	CTE – separates the analysis into logical steps.
+•	DATE_TRUNC() – groups transactions by month.
+•	GENERATE_SERIES() – generates a continuous monthly calendar.
+•	CROSS JOIN – creates a customer-month grid.
+•	LEFT JOIN and COALESCE() – includes months with zero transactions.
+•	AVG() OVER() – calculates each customer's historical average.
+•	NULLIF() – prevents division by zero.
+•	ROUND() – formats calculated values.
+
+Result -
+The query identifies customers whose transaction count in the latest dataset month is at least five and more than twice their historical monthly average. It also calculates an activity ratio.
+
+Business interpretation -
+This analysis helps detect sudden increases in customer transaction activity compared to their normal behavior. Such changes may indicate unusual financial patterns and can help analysts prioritize customers for further investigation.
+
 * 
 
 
