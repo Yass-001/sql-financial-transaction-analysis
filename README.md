@@ -334,6 +334,25 @@ Expected dataset size:
 
 
 
+\### Step 4. Data Quality Checks
+
+Performed SQL-based data quality checks in PostgreSQL to assess the reliability and consistency of the financial transaction dataset.
+
+The checks covered:
+
+Completeness: identification of missing values in important transaction fields.
+
+Uniqueness: detection of duplicate transaction records.
+
+Referential integrity: validation of relationships between transactions, accounts, and customers.
+
+Validity: identification of invalid transaction amounts and statuses.
+
+Temporal integrity: verification that transactions did not occur before account opening dates.
+
+Exchange rate validation: verification of exchange rate values and transaction conversion coverage.
+
+These checks help identify potential data issues before performing financial transaction analysis and anomaly detection.
 
 
 \## SQL Analytics
