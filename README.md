@@ -367,15 +367,41 @@ The project includes six core analytical queries:
 
 
 
-* Transaction Volume -
+* Transaction Volume
 
 Business question -
+How does the volume of completed financial transactions change over time, and how much money is processed each month?
 
 SQL techniques -
+•	DATE_TRUNC('month', transaction_date) – groups transactions by month.
+•	COUNT(*) – calculates the number of completed transactions per month.
+•	SUM(amount) – calculates the total transaction amount per month.
+•	WHERE status = 'COMPLETED' – excludes transactions that were not completed.
+•	GROUP BY – aggregates data by month.
+•	ORDER BY – sorts results chronologically.
 
 Result -
+The query returns one row per month with three columns: month, transaction_count, total_amount
+The results show monthly transaction volume and total transaction value, making it possible to identify periods with higher or lower activity.
 
 Business interpretation -
+This analysis helps monitor financial transaction activity and identify monthly trends. An increase in transaction count or total value may indicate growing customer activity, seasonal patterns, or changes in business performance. A sudden decrease may indicate reduced activity or potential operational issues.
+The analysis can support monthly performance monitoring and help identify unusual changes that may require further investigation.
+
+Transaction Volume by Currency
+
+Result -
+The query returns monthly transaction counts and total amounts separately for each currency, allowing comparison of transaction activity over time.
+
+Business interpretation -
+This analysis helps identify trends in transaction activity across different currencies. It prevents different currencies from being combined into one misleading total and supports monitoring currency-specific customer activity and business performance.
+
+* Large Transactions
+
+
+
+
+
 
 
 

@@ -1,5 +1,6 @@
 -- Data Quality Checks
 
+
 -- Check 1. Missing values (NULL)
 
 select
@@ -95,6 +96,4 @@ left join exchange_rates er
     and t.transaction_date::date = er.rate_date
 where t.status = 'COMPLETED'
   and er.currency is null;
-
-
 
