@@ -414,6 +414,26 @@ Business interpretation -
 This analysis helps identify high-value transactions that may require additional review. It supports financial monitoring and helps analysts investigate potentially unusual activity. The 10,000 threshold is an analytical example, not a universal regulatory limit.
 
 
+* Transaction Frequency
+
+Business question -
+Which customers make five or more completed transactions within the same calendar hour?
+
+SQL techniques -
+•	JOIN – connects transactions, accounts, and customers.
+•	DATE_TRUNC('hour') – groups transactions into hourly time periods.
+•	COUNT(*) – counts transactions per customer per hour.
+•	SUM() – calculates the total transaction value.
+•	GROUP BY – aggregates data by customer and hour.
+•	HAVING – filters groups with at least five transactions.
+•	ORDER BY – ranks results by transaction frequency.
+
+Result -
+The query returns customers who made at least five completed transactions within the same calendar hour, together with transaction counts and total amounts.
+
+Business interpretation -
+This analysis helps identify periods of unusually high customer activity. Frequent transactions within a short period may indicate unusual behaviour and can be selected for further investigation.
+
 * 
 
 
