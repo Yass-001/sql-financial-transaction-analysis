@@ -455,6 +455,34 @@ The query identifies customers whose transaction count in the latest dataset mon
 Business interpretation -
 This analysis helps detect sudden increases in customer transaction activity compared to their normal behavior. Such changes may indicate unusual financial patterns and can help analysts prioritize customers for further investigation.
 
+* Country Analysis
+
+Business question -
+Which countries generate the highest number and value of completed transactions, and how does transaction activity differ across currencies?
+
+SQL techniques -
+•	COUNT(*) – counts completed transactions.
+•	SUM() – calculates total transaction value.
+•	AVG() – calculates average transaction value.
+•	ROUND() – rounds calculated amounts.
+•	GROUP BY – aggregates data by country and currency.
+•	ORDER BY – ranks countries by transaction activity.
+•	COUNT(DISTINCT) – counts unique affected accounts.
+•	JOIN – connects transactions with exchange rates.
+•	Currency conversion – converts transaction amounts into EUR using daily exchange rates.
+•	WHERE IN – filters transactions from selected high-risk jurisdictions.
+
+Result -
+The three queries provide:
+1.	Transaction counts, total amounts, and average amounts by country and currency.
+2.	Country-level transaction statistics converted into EUR.
+3.	Transaction counts, affected accounts, and total amounts for selected high-risk jurisdictions.
+
+Business interpretation -
+This analysis helps compare financial activity across countries, identify major transaction markets, and examine exposure to selected higher-risk jurisdictions. EUR conversion makes transaction values comparable across currencies.
+
+Note: The countries IR, KP, and SY are illustrative selections for this portfolio project, not a verified or current official high-risk jurisdiction list. Exchange rates are also synthetic.
+
 * 
 
 
