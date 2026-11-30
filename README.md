@@ -398,7 +398,23 @@ This analysis helps identify trends in transaction activity across different cur
 
 * Large Transactions
 
+Business question -
+Which transactions exceed 10,000, and which customers and accounts are associated with them?
 
+SQL techniques -
+•	JOIN – connects transactions, accounts, and customers.
+•	WHERE – filters transactions with amounts greater than 10,000.
+•	ORDER BY DESC – sorts transactions from highest to lowest amount.
+•	Table aliases (t, a, c) – simplify query readability.
+
+Result -
+The query returns transactions above 10,000, including transaction details, customer information, account IDs, amounts, currencies, and statuses.
+
+Business interpretation -
+This analysis helps identify high-value transactions that may require additional review. It supports financial monitoring and helps analysts investigate potentially unusual activity. The 10,000 threshold is an analytical example, not a universal regulatory limit.
+
+
+* 
 
 
 
