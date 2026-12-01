@@ -170,10 +170,6 @@ not confirmed cases of financial crime.
 
 
 
-... in process ...
-
-
-
 sql-financial-transaction-analysis/
 
 
@@ -198,16 +194,21 @@ sql/
 
 01\_schema.sql
 
+02\_total_amount_of_data_checks.sql
 
+03\_index creation.sql
+
+04\_tables_quality_checks.sql
+
+05\_data_quality_checks.sql
+
+06\_core_analytics.sql
 
 screenshots/
-
-
 
 .gitignore
 
 README.md
-
 
 
 \## Requirements
