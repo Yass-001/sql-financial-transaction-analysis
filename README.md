@@ -486,7 +486,22 @@ Note: The countries IR, KP, and SY are illustrative selections for this portfoli
 * Dormant Accounts
 
 Business question -
+Which accounts show renewed transaction activity after at least 90 days of inactivity?
 
+SQL techniques -
+•	CTE – organizes transaction history before analysis.
+•	LAG() – retrieves the previous transaction date for each account.
+•	PARTITION BY – separates transaction histories by account.
+•	ORDER BY – arranges transactions chronologically.
+•	JOIN – connects accounts with customer information.
+•	INTERVAL – identifies inactivity periods of 90 days or more.
+•	Date subtraction – calculates the number of inactive days.
+
+Result -
+The query identifies completed transactions occurring after at least 90 days of inactivity. It returns account and customer details, previous transaction date, reactivation date, inactive days, and transaction information.
+
+Business interpretation -
+This analysis helps identify accounts that resume activity after long periods of inactivity. Such behaviour may warrant further investigation, particularly when the reactivation involves unusually large transactions or unusual counterparties.
 
 
 
