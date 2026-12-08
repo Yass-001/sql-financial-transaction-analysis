@@ -172,8 +172,6 @@ These checks help identify potential data issues before performing financial tra
 
 The project includes six core analytical queries:
 
-... in process ...
-
 ### Transaction Volume
 
 **Business question**
